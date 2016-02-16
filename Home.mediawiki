@@ -1,6 +1,6 @@
 =What's the difference between Froxlor and Froxlor-Extended?=
 
-Froxlor-Extended is developed for Debian only. So Support for RHEL, Gentoo and Ubuntu has dropped.
+Froxlor-Extended is designed only for Debian. Therefore, the support for RHEL, Gentoo and Ubuntu was removed. New Froxlor versions are merged so that all new Froxlor features are also available in Froxlor-Extended.
 
-Froxlor-Extended has the following addition features:
+Froxlor-Extended has the following additional features:
 * [[mailreject]] ([[https://redmine.froxlor.org/issues/636]])
