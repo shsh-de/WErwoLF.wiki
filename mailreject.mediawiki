@@ -1,0 +1,7 @@
+=Mailreject=
+On the edit page of an e-mail address, you can also specify that an email be accepted, rejected or discarded.
+
+The Settings mean:
+# accept - the email will delivered to the mailbox. This is the default for all e-mail addresses
+# reject - Postfix rejects the e-mail during the delivery - the sender should receive a note message about the denial
+# discard - Postfix accepts the email and delete it directly - the sender does not notice
