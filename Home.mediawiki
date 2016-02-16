@@ -3,4 +3,4 @@
 Froxlor-Extended is developed for Debian only. So Support for RHEL, Gentoo and Ubuntu has dropped.
 
 Froxlor-Extended has the following addition features:
-* [[mailreject]] ([[https://redmine.froxlor.org/issues/636]] - Rejected by Froxlor)
+* [[mailreject]] ([[https://redmine.froxlor.org/issues/636]])
