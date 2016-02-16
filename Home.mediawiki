@@ -1,0 +1,4 @@
+# What's the difference between Froxlor and Froxlor-Extended
+
+Froxlor-Extended has the following addition features:
+* [[mailreject]] ([[https://redmine.froxlor.org/issues/636]] - Rejected by Froxlor)
