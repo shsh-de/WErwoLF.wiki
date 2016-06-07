@@ -4,3 +4,5 @@ Froxlor-Extended is designed only for Debian. Therefore, the support for RHEL, G
 
 Froxlor-Extended has the following additional features:
 * [[mailreject]] ([[https://redmine.froxlor.org/issues/636]])
+* [[Authcode]] - the authcode. which is needed to transfer a domain can set/shown in domainsettings
+
