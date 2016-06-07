@@ -6,3 +6,5 @@ Froxlor-Extended has the following additional features:
 * [[mailreject]] ([[https://redmine.froxlor.org/issues/636]])
 * [[Authcode]] - the authcode. which is needed to transfer a domain can set/shown in domainsettings
 
+Planned features see [here](https://github.com/megaspatz/froxlor-extended/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement).
+
